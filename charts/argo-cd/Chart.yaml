@@ -19,7 +19,8 @@ maintainers:
 dependencies:
   - name: redis-ha
     version: 4.34.11
-    repository: https://dandydeveloper.github.io/charts/
+    # repository: https://dandydeveloper.github.io/charts/
+    repository: file:///root/k8s-cicd/argocd/argo-helm/charts/argo-cd/charts
     condition: redis-ha.enabled
 annotations:
   artifacthub.io/signKey: |
